@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A melhor comida japonesa</title>
+
+    <link rel="stylesheet" href="CSS/style.css">   
+    <link rel="shortcut icon" href="IMAGENS/favicon.ico" type="image/x-icon"> 
+    
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="boxLogo menu-fixo">   <!-- menu fixo é uma classe que fixa o menu na tela -->
+           <img src="IMAGENS/logo.png"  class="tamanhoLogo"  alt="LOGO DA EMPRESA"> 
+        
+    </div>
+
+    <div class="boxMenu menu-fixo">
+      <nav>
+        <ul>
+          
+          <li> <a href="index.html" class="botaoColorido"> Home </a>   </li>
+          <li> <a href="cardapio.html"> Cardápio </a>   </li>
+          <li> <a href="O Yugen.html"> O Yūgen </a>   </li>
+          <li> <a href="contato.html"> Contato </a>   </li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <!-- ESSA DIV BANNER ROTATIVO TEM UMA ANIMAÇAO NO CSS -->
+
+<div class="boxEspacoBranco"> teste</div>
+
+    <div class="boxBannerRotativo">  Tradição, frescor e sabor <br>em cada prato   </div>
+    <div class="formulario">
+       <form method="post" id="contato" action="mailto:empresax@gmail.com">
+        <!--Metodo post -para guardar conteudo
+        Metodo Get para pesquisa
+        action para enviar para o email da empresa cadastrada com outlook-->
+
+        <p>
+            <label for="cNome">Nome:</label> <br> 
+            <!--label que vai vir antes da caixa
+            for para posicionar a caixa
+            br-break quebra de linha-->
+            <input type="text" name="tNome" id="cNome" size="50">
+            <!--caixa para digitar/ type= tipo de texto
+            size = tamanho, maxlength quantidade permitida de caracteres
+            autofocus= cursor dentro da caixa
+            required= preenchimento obrigatorio -->
+            
+        </p>
+        <p>
+            <label for="cRua">Endereço</label> <br>
+            <input type="text" name="tRua" id="cRua" size="40" maxlength="50"
+            placeholder="rua, av,travessa" required />
+
+        </p>
+        <p>
+            <label for="cTel">Telefone:</label> <br>
+            <input type="tel" name="tmail" id="cTel" size="40" maxlength="50" required />
+
+        </p>
+        <p>
+            <label for="cMail">E-mail:</label> <br>
+            <input type="email" name="tMail" id="cMail" size="40" maxlength="50" required />
+        </p>
+        <p>
+            <label for="cMsg">Mensagem</label> <br>
+            <textarea name="tMsg" id="cMsg" cols="40" rows="s" placeholder="Deixe aqui sua mensagem"></textarea>
+        </p>
+
+        <input type="submit" name="Enviar"/>
+    </div>
+
+       
+
+
+    </form>
+
+
+
+    </div>
+
+    
+   
+  
+  
+  
+  <div class="boxBannerEstatico">
+    <img src="IMAGENS/bannerestatico.jpg.png"   class="tamanhoImgEstatico">
+  </div>
+  
+  
+
+
+<div class="boxRedesSociais">
+
+        <a href="#" target="_blank">       
+          <img src="IMAGENS/Facebook.png" class="tamanhoIcone" alt="">
+        </a>
+  
+        <a href="#" target="_blank">  
+          <img src="Imagens/Instagram.png" class="tamanhoIcone" alt="">
+        </a>
+
+      <!-- API PRONTA PARA IR PARA O WHATS DA EMPRES -->
+
+        <a href="https://api.whatsapp.com/send?phone=5511012345678" target="_blank">
+          <img src="IMAGENS/WhatsApp.png" alt="whatsapp" title="Abrir no WhatsApp"  class="tamanhoIcone">
+      </a>
+      
+  <!-- target _blank - abre a pagina numa nova ABA
+  title - quando passar o mouse mostra o texto 
+  -->
+ 
+</div>
+
+
+
+
+
+<div class="boxRodape"> 
+Todos Direitos Reservados - 2025
+</div>
+
+
+</div>
+
+
+
+
+
+  
+    
+</body>
+</html>
